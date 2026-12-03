@@ -1,7 +1,7 @@
 import { ShieldCheck, BookOpen, Smartphone, FolderTree, Eye, Clock } from 'lucide-react';
 import { MATH_TOPICS_TAGS } from '../data/content';
 
-const HERO_BUNDLE_IMAGE = 'https://i.ibb.co/DDyQyGNt/700-Mapas-Mentais-de-Matem-tica-comp.png';
+const HERO_BUNDLE_IMAGE = './images/hero-bundle.webp';
 
 interface HeroSectionProps {
   onCtaClick?: () => void;
@@ -54,7 +54,11 @@ export function HeroSection({ subtitle }: HeroSectionProps) {
             <img
               src={HERO_BUNDLE_IMAGE}
               alt="Mockup do material de +700 Mapas Mentais de Fórmulas de Matemática para Ensino Médio e Concursos Públicos"
-              referrerPolicy="no-referrer"
+              width={640}
+              height={640}
+              fetchPriority="high"
+              loading="eager"
+              decoding="async"
               className="w-full h-auto object-cover"
             />
           </div>
@@ -64,33 +68,48 @@ export function HeroSection({ subtitle }: HeroSectionProps) {
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-slate-700 bg-white/70 px-4 py-2 rounded-full border border-[#D5E5F9]">
           <div className="flex -space-x-2 overflow-hidden">
             <img
-              src="https://i.ibb.co/jkqGT5m0/ffff.jpg"
+              src="./images/avatar-1.webp"
               alt="Foto de perfil de aluno 1"
-              referrerPolicy="no-referrer"
+              width={28}
+              height={28}
+              loading="eager"
+              decoding="async"
               className="inline-block h-7 w-7 rounded-full ring-2 ring-white object-cover bg-slate-200"
             />
             <img
-              src="https://i.ibb.co/LzF2Sc02/dddd.jpg"
+              src="./images/avatar-2.webp"
               alt="Foto de perfil de aluno 2"
-              referrerPolicy="no-referrer"
+              width={28}
+              height={28}
+              loading="eager"
+              decoding="async"
               className="inline-block h-7 w-7 rounded-full ring-2 ring-white object-cover bg-slate-200"
             />
             <img
-              src="https://i.ibb.co/bfNgMZv/images.jpg"
+              src="./images/avatar-3.webp"
               alt="Foto de perfil de aluno 3"
-              referrerPolicy="no-referrer"
+              width={28}
+              height={28}
+              loading="eager"
+              decoding="async"
               className="inline-block h-7 w-7 rounded-full ring-2 ring-white object-cover bg-slate-200"
             />
             <img
-              src="https://i.ibb.co/9m9bXJsv/aaaa.jpg"
+              src="./images/avatar-4.webp"
               alt="Foto de perfil de aluno 4"
-              referrerPolicy="no-referrer"
+              width={28}
+              height={28}
+              loading="eager"
+              decoding="async"
               className="inline-block h-7 w-7 rounded-full ring-2 ring-white object-cover bg-slate-200"
             />
             <img
-              src="https://i.ibb.co/M5QvNJH0/aaa.jpg"
+              src="./images/avatar-5.webp"
               alt="Foto de perfil de aluno 5"
-              referrerPolicy="no-referrer"
+              width={28}
+              height={28}
+              loading="eager"
+              decoding="async"
               className="inline-block h-7 w-7 rounded-full ring-2 ring-white object-cover bg-slate-200"
             />
           </div>

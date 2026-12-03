@@ -37,7 +37,11 @@ export function PracticeCarousel(_props: PracticeCarouselProps) {
               <img
                 src={slide.image}
                 alt={slide.title}
-                referrerPolicy="no-referrer"
+                width={640}
+                height={427}
+                loading="eager"
+                decoding="async"
+                fetchPriority="low"
                 draggable={false}
                 className="h-[240px] sm:h-[360px] md:h-[440px] w-auto block"
               />

@@ -46,7 +46,11 @@ export function TestimonialsSection(_props: TestimonialsSectionProps) {
               <img
                 src={item.image}
                 alt={item.alt}
-                referrerPolicy="no-referrer"
+                width={360}
+                height={640}
+                loading="eager"
+                decoding="async"
+                fetchPriority="low"
                 draggable={false}
                 className="h-[360px] sm:h-[420px] md:h-[460px] w-auto block"
               />

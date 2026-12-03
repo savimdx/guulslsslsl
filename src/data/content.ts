@@ -41,7 +41,7 @@ export const DEFAULT_CONFIG: OfferConfig = {
   ],
 };
 
-export const PRODUCT_BUNDLE_IMAGE = 'https://i.ibb.co/DDyQyGNt/700-Mapas-Mentais-de-Matem-tica-comp.png';
+export const PRODUCT_BUNDLE_IMAGE = './images/hero-bundle.webp';
 
 export const MATH_TOPICS_TAGS = [
   'Produtos notáveis',
@@ -66,7 +66,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'areas-figuras-planas',
     title: 'Áreas das Figuras Planas',
     category: 'Geometria Plana',
-    image: 'https://i.ibb.co/ynY58f5Q/reas-das-Figuras-Planas.png',
+    image: './images/mindmap-1-areas-planas.webp',
     description: 'Fórmulas visuais de áreas das figuras planas.',
     formulas: [],
     keyTopics: [],
@@ -75,7 +75,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'funcao-exponencial',
     title: 'Função Exponencial — Guia Visual Completo',
     category: 'Funções',
-    image: 'https://i.ibb.co/vCSBp6DH/Fun-o-Exponencial-Guia-Visual-Completo.png',
+    image: './images/mindmap-2-exponencial.webp',
     description: 'Guia visual completo de função exponencial.',
     formulas: [],
     keyTopics: [],
@@ -84,7 +84,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'semelhanca-triangulos',
     title: 'Guia Colorido da Semelhança de Triângulos',
     category: 'Geometria',
-    image: 'https://i.ibb.co/mV1kvRdC/Guia-Colorido-da-Semelhan-a-de-Tri-ngulos.png',
+    image: './images/mindmap-3-semelhanca.webp',
     description: 'Semelhança de triângulos em formato visual.',
     formulas: [],
     keyTopics: [],
@@ -93,7 +93,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'combinatoria-matematica',
     title: 'Guia Visual de Combinatória Matemática',
     category: 'Combinatória',
-    image: 'https://i.ibb.co/dH8jybv/Guia-Visual-de-Combinat-ria-Matem-tica.png',
+    image: './images/mindmap-4-combinatoria.webp',
     description: 'Guia visual de análise combinatória.',
     formulas: [],
     keyTopics: [],
@@ -102,7 +102,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'geometria-analitica',
     title: 'Guia Visual de Geometria Analítica',
     category: 'Geometria Analítica',
-    image: 'https://i.ibb.co/Jw0LZCyd/Guia-Visual-de-Geometria-Anal-tica.png',
+    image: './images/mindmap-5-analitica.webp',
     description: 'Guia visual de geometria analítica.',
     formulas: [],
     keyTopics: [],
@@ -111,7 +111,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'relacoes-trigonometricas',
     title: 'Guia Visual de Relações Trigonométricas',
     category: 'Trigonometria',
-    image: 'https://i.ibb.co/k2gwnSbh/Guia-Visual-de-Rela-es-Trigonom-tricas.png',
+    image: './images/mindmap-6-relacoes-trig.webp',
     description: 'Guia visual de relações trigonométricas.',
     formulas: [],
     keyTopics: [],
@@ -120,7 +120,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'lei-dos-cossenos',
     title: 'Infográfico Colorido da Lei dos Cossenos',
     category: 'Trigonometria',
-    image: 'https://i.ibb.co/7xvrQ8Qq/Infogr-fico-Colorido-da-Lei-dos-Cossenos.png',
+    image: './images/mindmap-7-lei-cossenos.webp',
     description: 'Infográfico colorido da Lei dos Cossenos.',
     formulas: [],
     keyTopics: [],
@@ -129,7 +129,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'lei-dos-senos',
     title: 'Infográfico Colorido da Lei dos Senos',
     category: 'Trigonometria',
-    image: 'https://i.ibb.co/4Rt17bHM/Infogr-fico-colorido-da-Lei-dos-Senos.png',
+    image: './images/mindmap-8-lei-senos.webp',
     description: 'Infográfico colorido da Lei dos Senos.',
     formulas: [],
     keyTopics: [],
@@ -138,7 +138,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'analise-combinatoria',
     title: 'Infográfico Colorido de Análise Combinatória',
     category: 'Combinatória',
-    image: 'https://i.ibb.co/ccrsxMP5/Infogr-fico-Colorido-de-An-lise-Combinat-ria.png',
+    image: './images/mindmap-9-analise-comb.webp',
     description: 'Infográfico colorido de análise combinatória.',
     formulas: [],
     keyTopics: [],
@@ -147,7 +147,7 @@ export const MINDMAP_SLIDES: MindMapSlide[] = [
     id: 'areas-e-volumes',
     title: 'Infográfico Colorido de Áreas e Volumes',
     category: 'Geometria Espacial',
-    image: 'https://i.ibb.co/NdghK3d4/Infogr-fico-Colorido-de-reas-e-Volumes.png',
+    image: './images/mindmap-10-areas-volumes.webp',
     description: 'Infográfico colorido de áreas e volumes.',
     formulas: [],
     keyTopics: [],
@@ -189,74 +189,31 @@ export const TESTIMONIAL_IMAGES = [
   {
     id: 'dep-1',
     alt: 'Conversa de WhatsApp com Juliana Martins',
-    image: 'https://i.ibb.co/Q3Mt59p6/Conversa-de-Whats-App-com-Juliana-Martins.png',
+    image: './images/dep-1.webp',
   },
   {
     id: 'dep-2',
     alt: 'Conversa no WhatsApp com Juliana',
-    image: 'https://i.ibb.co/XfN2p8Zd/Conversa-no-Whats-App-com-Juliana.png',
+    image: './images/dep-2.webp',
   },
   {
     id: 'dep-3',
     alt: 'Depoimento no WhatsApp em português',
-    image: 'https://i.ibb.co/3y5g5cNZ/Depoimento-no-Whats-App-em-portugu-s.png',
+    image: './images/dep-3.webp',
   },
   {
     id: 'dep-4',
     alt: 'Depoimento positivo no WhatsApp',
-    image: 'https://i.ibb.co/ymGsqd39/Depoimento-positivo-no-Whats-App.png',
+    image: './images/dep-4.webp',
   },
   {
     id: 'dep-5',
     alt: 'Depoimento sobre mapas mentais no WhatsApp',
-    image: 'https://i.ibb.co/B5FRYq0Y/Depoimento-sobre-mapas-mentais-no-Whats-App.png',
+    image: './images/dep-5.webp',
   },
 ];
 
-export const TESTIMONIALS_DATA: TestimonialItem[] = [
-  {
-    id: 't1',
-    name: 'Amanda Oliveira',
-    role: 'Aluna do 3º Ano · Foco no ENEM',
-    time: '14:25',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
-    chatMessages: [
-      { sender: 'support', text: 'Oi Amanda! Como está sendo usar os mapas mentais de matemática?', time: '14:21' },
-      { sender: 'student', text: 'Oii! Nossa, usei hoje para revisar funções e trigonometria, já gostei muito!', time: '14:23' },
-      { sender: 'student', text: 'Imprimi e ficou muito nítido. Eu travava muito na hora de lembrar as fórmulas de geometria espacial, agora bato o olho e já sei qual usar!', time: '14:24' },
-      { sender: 'student', text: 'Ajuda muito porque já vem tudo organizado e esquematizado. Salvou minha revisão pro simulado! 🙏❤️', time: '14:25' },
-    ],
-    audioNote: {
-      duration: '0:18',
-      time: '14:26',
-    },
-  },
-  {
-    id: 't2',
-    name: 'Lucas Ferreira',
-    role: 'Vestibulando de Engenharia',
-    time: '18:42',
-    avatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80',
-    chatMessages: [
-      { sender: 'support', text: 'Fala Lucas! O material atendeu o que você precisava para as exatas?', time: '18:38' },
-      { sender: 'student', text: 'Cara, muito acima do que eu esperava. A parte de PA, PG e análise combinatória é surreal de clara.', time: '18:40' },
-      { sender: 'student', text: 'Eu perdia um tempão procurando fórmula em caderno velho e apostila gigante. Com o material no tablet vou direto no ponto.', time: '18:41' },
-      { sender: 'student', text: 'Valeu cada centavo, super recomendo pra quem tá focado em passar!', time: '18:42' },
-    ],
-  },
-  {
-    id: 't3',
-    name: 'Beatriz Santos',
-    role: 'Estudante do 2º Ano do E.M.',
-    time: '10:15',
-    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&auto=format&fit=crop&q=80',
-    chatMessages: [
-      { sender: 'support', text: 'Olá Beatriz! Conseguiu baixar o material certinho?', time: '10:11' },
-      { sender: 'student', text: 'Chegou no mesmo segundo no meu e-mail! Já coloquei no Google Drive e no meu celular.', time: '10:13' },
-      { sender: 'student', text: 'As cores e os desenhos facilitam demais pra quem tem memória visual como eu. Tirou todo o medo que eu tinha de matemática!', time: '10:15' },
-    ],
-  },
-];
+export const TESTIMONIALS_DATA: TestimonialItem[] = [];
 
 export const FAQ_DATA: FaqItem[] = [
   {

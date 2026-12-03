@@ -31,7 +31,10 @@ export function OfferCardSection({ config, onCtaClick }: OfferCardSectionProps) 
               <img
                 src={PRODUCT_BUNDLE_IMAGE}
                 alt={config.productTitle}
-                referrerPolicy="no-referrer"
+                width={640}
+                height={640}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover"
               />
             </div>

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { DEFAULT_CONFIG } from './data/content';
 import { OfferConfig } from './types';
 
@@ -17,10 +17,17 @@ import { OfferCardSection } from './components/OfferCardSection';
 import { GuaranteeSection } from './components/GuaranteeSection';
 import { FaqSection } from './components/FaqSection';
 import { FinalCtaSection } from './components/FinalCtaSection';
-import { ConfigDrawer } from './components/ConfigDrawer';
-import { CheckoutModal } from './components/CheckoutModal';
-import { ImageModal } from './components/ImageModal';
 import { SalesNotification } from './components/SalesNotification';
+
+const ConfigDrawer = lazy(() =>
+  import('./components/ConfigDrawer').then((m) => ({ default: m.ConfigDrawer }))
+);
+const CheckoutModal = lazy(() =>
+  import('./components/CheckoutModal').then((m) => ({ default: m.CheckoutModal }))
+);
+const ImageModal = lazy(() =>
+  import('./components/ImageModal').then((m) => ({ default: m.ImageModal }))
+);
 
 const CONFIG_STORAGE_KEY = 'math_salespage_config_v1';
 
@@ -179,28 +186,36 @@ export default function App() {
         checkoutUrl={config.checkoutUrl}
       />
 
-      {/* Modals & Drawers */}
-      <ConfigDrawer
-        isOpen={isConfigOpen}
-        onClose={() => setIsConfigOpen(false)}
-        config={config}
-        onSave={handleSaveConfig}
-      />
+      {/* Modals & Drawers (loaded on demand) */}
+      <Suspense fallback={null}>
+        {isConfigOpen && (
+          <ConfigDrawer
+            isOpen={isConfigOpen}
+            onClose={() => setIsConfigOpen(false)}
+            config={config}
+            onSave={handleSaveConfig}
+          />
+        )}
 
-      <CheckoutModal
-        isOpen={isCheckoutModalOpen}
-        onClose={() => setIsCheckoutModalOpen(false)}
-        config={config}
-        onUpdateCheckoutUrl={handleUpdateCheckoutUrl}
-        onOpenConfig={() => setIsConfigOpen(true)}
-      />
+        {isCheckoutModalOpen && (
+          <CheckoutModal
+            isOpen={isCheckoutModalOpen}
+            onClose={() => setIsCheckoutModalOpen(false)}
+            config={config}
+            onUpdateCheckoutUrl={handleUpdateCheckoutUrl}
+            onOpenConfig={() => setIsConfigOpen(true)}
+          />
+        )}
 
-      <ImageModal
-        isOpen={lightboxData.isOpen}
-        imageSrc={lightboxData.src}
-        title={lightboxData.title}
-        onClose={handleCloseImage}
-      />
+        {lightboxData.isOpen && (
+          <ImageModal
+            isOpen={lightboxData.isOpen}
+            imageSrc={lightboxData.src}
+            title={lightboxData.title}
+            onClose={handleCloseImage}
+          />
+        )}
+      </Suspense>
     </div>
   );
 }

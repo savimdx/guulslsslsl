@@ -30,6 +30,7 @@
   width: max-content;
   animation: infinite-marquee 48s linear infinite;
   will-change: transform;
+  backface-visibility: hidden;
 }
 
 .animate-infinite-marquee-testimonials {
@@ -37,4 +38,5 @@
   width: max-content;
   animation: infinite-marquee 26s linear infinite;
   will-change: transform;
+  backface-visibility: hidden;
 }
